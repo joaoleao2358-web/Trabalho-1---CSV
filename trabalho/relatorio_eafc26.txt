@@ -1,0 +1,84 @@
+RELATÓRIO DO PROJETO
+============================================================
+
+Nome do dataset: EAFC26-Men - Jogadores Masculinos
+Tema: jogadores masculinos do EAFC26
+
+Quantidade de registros: 16228
+Quantidade de colunas: 59
+
+Colunas:
+- ID
+- Rank
+- Name
+- GENDER
+- OVR
+- PAC
+- SHO
+- PAS
+- DRI
+- DEF
+- PHY
+- Acceleration
+- Sprint Speed
+- Positioning
+- Finishing
+- Shot Power
+- Long Shots
+- Volleys
+- Penalties
+- Vision
+- Crossing
+- Free Kick Accuracy
+- Short Passing
+- Long Passing
+- Curve
+- Dribbling
+- Agility
+- Balance
+- Reactions
+- Ball Control
+- Composure
+- Interceptions
+- Heading Accuracy
+- Def Awareness
+- Standing Tackle
+- Sliding Tackle
+- Jumping
+- Stamina
+- Strength
+- Aggression
+- Position
+- Weak foot
+- Skill moves
+- Preferred foot
+- Height
+- Weight
+- Alternative positions
+- Age
+- Nation
+- League
+- Team
+- play style
+- url
+- GK Diving
+- GK Handling
+- GK Kicking
+- GK Positioning
+- GK Reflexes
+- card
+
+ESTATÍSTICAS:
+
+Coluna: Age
+Mínimo: 17.0
+Máximo: 44.0
+Média: 25.85
+Valores válidos: 16228
+
+FILTROS:
+
+CONCLUSÃO:
+O programa conseguiu carregar e analisar os dados do arquivo CSV.
+Foi possível observar informações importantes sobre os jogadores.
+Também foi possível aplicar filtros e gerar estatísticas simples.
